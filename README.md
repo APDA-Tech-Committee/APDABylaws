@@ -186,6 +186,10 @@ Section 5.07 *Loans to Trustees or Officers*. No loans, other than through the p
 
 Section 5.08 *Tournaments*. APDA shall, by majority vote of the members, from time to time sanction debating tournaments hosted by its members. Each sanctioned tournament shall make known to competitors its tabulation procedures, judging procedures and debating format, and, if providing accommodations to competitors, pledge to provide safe accommodations. Except as otherwise provided by the Certificate of Incorporation or these Bylaws, the Corporation shall not direct how a member shall tabulate is tournament, how many rounds of debate a tournament shall have, the content of debate topics or resolutions that a tournament shall have, or any other specifics as to how a member shall run a tournament. In order to distribute -oty points, a tournament must be qualifying.
 
+APDA shall, by majority vote of the members, determine the host of the APDA Novice Tournament.
+
+APDA shall, by majority vote of the members, determine the host of the ProAms Tournament. It shall be held in the fall.
+
 Section 5.09 *National Debate Championship*
 
 A. *Championship*. APDA shall sponsor an annual National Debate Championship (“Championship”). The host and location of the Championship shall be determined by majority vote of the members. APDA shall from time to time establish tabulation and judging procedures for the Championship and shall appoint a tabulation observer to the Championship.

@@ -212,3 +212,4 @@ D. Eligibility. All current and former members of APDA are eligible for a DSA, a
 
 E. Presentation. The recipient(s) of the DSA shall be honored publicly.
 
+Section 5.13 Exceptions. Individual exceptions to any portion of these bylaws must be voted on by the body and approved by all but one or all of the members voting in order to be valid.

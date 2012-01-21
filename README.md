@@ -96,7 +96,9 @@ B. Other trustees shall be divided into two classes, hereby designated Class A a
 
 C. The initial Board of Trustees shall be comprised of those trustees named in the Certificate of Incorporation. Thereafter, subject to the provision of subsections A and B of this Section, trustees shall be elected at an annual meeting of the members as provided in by Section 2.13, and each shall continue in office until his successor is elected or qualified, or until his death, resignation, or removal from office. The tenure of incumbent members of the Board of Trustees shall not be affected by an increase or decrease in the number of trustees.
 
-D. Trustees in Class A and Class B shall not be enrolled in any member school and may not participate in any APDA sanctioned tournament, Section 3.04 Newly-Created Trusteeships and Vacancies. Newly-created trusteeships resulting from an increase in the number of trustees elected and vacancies occurring in the Board for any reason, may be filled by vote of the members. A trustee elected to fill a vacancy shall hold office until the next annual meeting at which the election of trustees is in the regular order of business, and until his successor shall be elected.
+D. Trustees in Class A and Class B shall not be enrolled in any member school and may not participate in any APDA sanctioned tournament, and may not compete for or serve as the coach of any member institution.
+
+Section 3.04 Newly-Created Trusteeships and Vacancies. Newly-created trusteeships resulting from an increase in the number of trustees elected and vacancies occurring in the Board for any reason, may be filled by vote of the members. A trustee elected to fill a vacancy shall hold office until the next annual meeting at which the election of trustees is in the regular order of business, and until his successor shall be elected.
 
 Section 3.05 Resignation. Any trustee may resign from office at any time by delivering a resignation in writing to APDA. Such resignation shall take effect at the time specified therein, and unless otherwise specified, no acceptances of such resignation shall be necessary to make it secure.
 

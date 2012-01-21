@@ -76,7 +76,9 @@ Section 2.17 Action by Members Without a Meeting. Whenever under any provision o
 
 Section 2.18 Who Shall be Eligible to Vote.
 
-Only those APDA members who have competed at or attended at least three APDA-sanctioned tournaments during the course of a single academic year shall be eligible to vote at meetings of members. The North American Debate Championship, all Novice tournaments, and all APDA-sanctioned tournaments count towards the three tournament requirement. For the first two special meetings of each academic year, as defined in Section 2.05 of these Bylaws, eligibility to vote shall be determined based on tournament attendance during the previous academic year.
+A. Generally. Only those APDA members who have competed at or attended had 2 students compete at or attend at least three APDA-sanctioned tournaments during the course of a single academic year shall be eligible to vote at meetings of members. For the first two special meetings of each academic year, as defined in Section 2.05 of these Bylaws, eligibility to vote shall be determined based on tournament attendance during the previous academic year.
+
+B. Elections. Any member wishing to vote for the election of APDA's officers must disclose the email address of the person who will be casting the member's vote. Disclosure must be made to the ex officio members of the Board of Trustees at least two weeks prior to the election.
 
 Article III
 

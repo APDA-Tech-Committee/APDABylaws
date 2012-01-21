@@ -180,9 +180,27 @@ Section 5.07 Loans to Trustees or Officers. No loans, other than through the pur
 
 Section 5.08 Tournaments.
 
-APDA shall, by majority vote of the members, from time to time sanction debating tournaments hosted by its members. Each sanctioned tournament shall make known to competitors its tabulation procedures, judging procedures and debating format, and, if providing accommodations to competitors, pledge to provide safe accommodations. Except as otherwise provided by the Certificate of Incorporation or these Bylaws, the Corporation shall not direct how a member shall tabulate is tournament, how many rounds of debate a tournament shall have, the content of debate topics or resolutions that a tournament shall have, or any other specifics as to how a member shall run a tournament. In order to distribute -oty points, a tournament must be qualifying. Teams hosting APDA-sanctioned tournaments must clearly indicate in their invitations if they plan to impose late fees and other punitive measures on attending teams that do not pay registration fees on time.
+A. Sanctioning. APDA shall, by majority vote of the members, from time to time sanction debating tournaments hosted by its members. Each sanctioned tournament shall make known to competitors its tabulation procedures, judging procedures and debating format, and, if providing accommodations to competitors, pledge to provide safe accommodations. Except as otherwise provided by the Certificate of Incorporation or these Bylaws, the Corporation shall not direct how a member shall tabulate is tournament, how many rounds of debate a tournament shall have, the content of debate topics or resolutions that a tournament shall have, or any other specifics as to how a member shall run a tournament. In order to distribute -oty points, a tournament must be APDA-sanctioned.
 
-Teams hosting APDA-sanctioned tournaments may not instruct a judge to give a score higher or lower than 25 for a speech that the judge considers to be average. Teams that give such instructions will be fined the average cost of registration at their tournament.
+B. Eligibility.
+
+1. APDA shall maintain a "Best Practices" document, containing a list of expectations with which APDA-sanctioned tournaments should comply. If a member that has hosted an APDA-sanctioned tournament requests that one of its future tournaments be sanctioned by APDA, the member must disclose the answer to each of the following questions about its most recent APDA-sanctioned tournament.
+
+(I) Did the tournament violate any of the Best Practices?
+
+(II) If any of the Best Practices were violated, why were they violated, and what steps are being taken to ensure the practices are not violated at future tournaments? (Answer "N/A" if no Best Practices were violated.)
+
+Disclosure must be made to the league by posting in the "General" section of APDA's private online message board. Disclosure must take place no later than 2 weeks prior to the meeting at which the member is requesting an APDA-sanction for its tournament. If disclosure does not take place by that time, the member's request for a tournament shall be denied. The Board may grant extensions on a case by case basis.
+
+2. If a member that has hosted an APDA-sanctioned tournament requests that one of its future tournaments be sanctioned by APDA, the member must disclose the number of competing debaters from each member institution. Disclosure should be made to the ex officio members of the Board of Trustees, and must take place no later than 2 weeks prior to the meeting at which the member is requesting an APDA-sanction for its tournament. If disclosure does not take place by that time, the member's request for a tournament shall be denied. The board may grant extensions on a case by case basis.
+
+C. Directions.
+
+1. Teams hosting APDA-sanctioned tournaments must clearly indicate in their invitations if they plan to impose late fees and other punitive measures on attending teams that do not pay registration fees on time.
+
+2. Teams hosting APDA-sanctioned tournaments may not instruct a judge to give a score higher or lower than 25 for a speech that the judge considers to be average. Teams that give such instructions will be fined the average cost of registration at their tournament.
+
+E. Other Tournaments.
 
 APDA shall, by majority vote of the members, determine the host of the APDA Novice Tournament(s).
 

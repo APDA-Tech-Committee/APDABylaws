@@ -200,6 +200,8 @@ C. Directions.
 
 2. Teams hosting APDA-sanctioned tournaments may not instruct a judge to give a score higher or lower than 25 for a speech that the judge considers to be average. Teams that give such instructions will be fined the average cost of registration at their tournament.
 
+3. If the Board of Trustees appoints a Tab Observer to monitor a particular tournament, the team hosting that tournament must allow the observer to monitor the tournament's tab room, and must give the observer access to all information relevant to tabulation. The appointment of a Tab Observer requires the agreement of 5 of the ex officio members of the Board of Trustees.
+
 E. Other Tournaments.
 
 APDA shall, by majority vote of the members, determine the host of the APDA Novice Tournament(s).

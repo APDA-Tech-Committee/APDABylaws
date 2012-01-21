@@ -202,6 +202,8 @@ C. Directions.
 
 3. If the Board of Trustees appoints a Tab Observer to monitor a particular tournament, the team hosting that tournament must allow the observer to monitor the tournament's tab room, and must give the observer access to all information relevant to tabulation. The appointment of a Tab Observer requires the agreement of 5 of the ex officio members of the Board of Trustees.
 
+4. If there is only one APDA-sanctioned tournament scheduled for a particular weekend, that tournament is "unopposed." Each member institution which hosts an unopposed tournament shall pay APDA a fee in the amount of $7 for each 2-person team that competes at its tournament, excluding the first sixty 2-person teams. The fee must be paid to APDA no later than 3 month after the conclusion of the tournament, or before APDA’s next National Championship tournament, whichever comes first. Failure to pay will disqualify the member from competing in APDA's next National Championship tournament. No member shall be required to pay a fee for hosting the National Championship tournament or the North American Championship tournament.
+
 E. Other Tournaments.
 
 APDA shall, by majority vote of the members, determine the host of the APDA Novice Tournament(s).

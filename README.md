@@ -12,7 +12,7 @@ Article I Offices
 Section 1.01 Location
 ---------------------
 
-The principal office of the American Parliamentary Debate Association (hereafter “APDA”) within the State of New York shall be located at: 401 Alfred Lerner Hall, MC 2602, 2920 Broadway, New York, NY 10027. The post office address of an office of APDA without the State at which the books and records of account of APDA shall be kept is: One Whig Hall, Princeton University, Princeton, New Jersey 08544. APDA may also maintain additional offices at such other places within or outside the State of New York as the Board of Trustees may from time to time determine.
+The principal office of the American Parliamentary Debate Association (hereafter “APDA”) within the State of New York shall be located at: 401 Alfred Lerner Hall, MC 2602, 2920 Broadway, New York, NY 10027. The post office address of an office of APDA at which the books and records of account of APDA shall be kept is: One Whig Hall, Princeton University, Princeton, New Jersey 08544. APDA may maintain additional offices at such other places as the Board of Trustees may determine.
 
 Article II Members
 ==================
@@ -263,7 +263,7 @@ The fiscal year of APDA shall begin on June 1 and end on May 31.
 Section 5.02 Corporate Seal
 ---------------------------
 
-The seal of APDA shall be circular in form and contain the name of APDA, the words “Corporate Seal” and “New York” and the year APDA was formed, in the center. APDA may use the seal by causing it or a facsimile of it to be affixed or impressed or reproduced in any manner.
+The seal of APDA shall be circular in form and contain the name of APDA, the words “Corporate Seal” and “New York” and the year APDA was formed, 1981, in the center. APDA may use the seal by causing it or a facsimile of it to be affixed or impressed or reproduced in any manner.
 
 Section 5.03 Checks, Notes, and Contracts
 -----------------------------------------
@@ -273,23 +273,21 @@ The Board of Trustees shall determine who shall be authorized from time to time 
 Section 5.04 Books and Records
 ------------------------------
 
-APDA shall keep at its principal office in the State of New York (1) correct and complete books and records of accounts; (2) minutes of the proceedings of its members; Board and any committee of APDA, and (3) a current list or record containing the names and addresses of all members, trustees, and officers of APDA.
-
-Any of the books, records and minutes of APDA may be in written form or in any other form capable of being converted into written for within a reasonable time.
+APDA shall maintain (1) correct and complete books and records of accounts; (2) minutes of the proceedings of its members; and (3) a current list of the members, trustees, and officers of APDA.
 
 Section 5.05 Amendments to the Certificate and Bylaws
 -----------------------------------------------------
 
 The Certificate of Incorporation may be amended by the members pursuant to §802 of the New York Not-For-Profit Corporation Law.
 
-These Bylaws may be amended or repealed, and new Bylaws may be adopted only by a two-thirds vote of those present in a quorum meeting. If any Bylaw regulating an impending election of trustees is adopted, amended or repealed by the Board, there shall be set forth in the notice of the next meeting of members for the election of trustees the Bylaws so adopted, amended of repealed, together with the concise statement of the changes made.
+These Bylaws may be amended or repealed, and new Bylaws may be adopted only by a two-thirds vote of those present in a quorum meeting. If any Bylaw regulating an impending election of trustees is adopted, amended or repealed by the Board, there shall be set forth in the notice of the next meeting of members for the election of trustees the Bylaws so adopted, amended or repealed, together with the concise statement of the changes made.
 
 Section 5.06 Indemnification and Insurance
 ------------------------------------------
 
-APDA may indemnify any person made, or threatened to be made, a party to an action or proceeding other than one by or in the right of APDA to procure a judgment in its favor, whether civil or criminal, by reason of the fact that such person or such person’s testator or intestate is or was a trustees or officer of APDA or serves or served any other corporation, partnership, joint venture, trust, employee benefit plan or other enterprise in any capacity at the request of APDA, and APDA may advance such person’s related expenses, to the full extent permitted by law. APDA shall have the power to purchase and maintain insurance to indemnify APDA and its trustees and officers to the full extent such indemnification is permitted by law.
+APDA may indemnify any person made, or threatened to be made, a party to an action or proceeding other than one by or in the right of APDA to procure a judgment in its favor, whether civil or criminal, by reason of the fact that such person or such person’s testator or intestate is or was a trustee or officer of APDA or serves or served any other corporation, partnership, joint venture, trust, employee benefit plan or other enterprise in any capacity at the request of APDA, and APDA may advance such person’s related expenses, to the full extent permitted by law. APDA shall have the power to purchase and maintain insurance to indemnify APDA and its trustees and officers to the full extent such indemnification is permitted by law.
 
-In no case however, shall APDA indemnify, reimburse, or insure and person for any taxes imposed on such individual under chapter 42 of the Internal Revenue Code of 1986, as now in effect or as may be amended (“the Code”). Further, if at any time APDA is deemed to be a private foundation within the meaning of section 509 of the Code then, during such time, no payment shall be made under this Article if such payments would constitute an act of self-dealing or a taxable expenditure, as defined in §4941(d) of §4945(d), respectively, of the Code.
+In no case shall APDA indemnify, reimburse, or insure and person for any taxes imposed on such individual under chapter 42 of the Internal Revenue Code of 1986, as now in effect or as may be amended (“the Code”). Further, if at any time APDA is deemed to be a private foundation within the meaning of section 509 of the Code then, during such time, no payment shall be made under this Article if such payments would constitute an act of self-dealing or a taxable expenditure, as defined in §4941(d) of §4945(d), respectively, of the Code.
 
 If any part of this Article shall be found in any action, suit or proceeding to be invalid or ineffective, the validity and the effectiveness of the remaining parts shall not be affected.
 

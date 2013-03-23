@@ -18,19 +18,23 @@ Article II Members
 ==================
 
 Section 2.01 Who Shall Be Members
-----------------------------------
+---------------------------------
 
-The members of APDA shall consist of Any speech or debating organization at any community college, junior college, four-year college, or university in the United States, its commonwealths, districts and territories, as shall pay dues prescribed by the membership, and as shall be approved as a member of APDA. from time to time by vote of the membership.
+Any speech or debating organization at a community college, junior college, four-year college, or university in the United States, its commonwealths, districts and territories, or in the Dominion of Canada, shall be eligible to become a member of APDA. Membership in APDA shall be contingent upon the payment of dues prescribed by this status and approval by the Board of Trustees.
 
 Section 2.02 Transfer, Term and Termination of Membership
 ---------------------------------------------------------
 
-Membership in APDA shall not be transferable. Notwithstanding the foregoing, any member, after having fulfilled all obligations to the Corporation, may resign by written notice to the Secretary of APDA (any such resignation to take effect as specified therein, or if not specified, upon receipt by the Vice President for Operations), and any member may be removed or suspended at any time with cause by a two-thirds vote of the other members. Section 2.03 Dues
+Membership in APDA shall not be transferable. Notwithstanding the foregoing, any member, after having fulfilled all obligations to the Corporation, may resign by written notice to the Vice President for Operations of APDA (any such resignation to take effect as specified therein, or if not specified, upon receipt by the Vice President for Operations), and any member may be removed or suspended at any time by a two-thirds vote of the other members. Any member of APDA so removed or suspended may be reinstated by a majority vote of the membership at a meeting of the body following the initial suspension.
+
+Section 2.03 Dues
 -----------------
 
-A. Annual Dues. The membership may determine from time to time the amount of annual dues payable to the Corporation by members.
+A. Annual Dues. The membership may determine the amount of annual dues payable to the Corporation by members.
 
-B. Payment of Dues. Dues shall be payable in advance on the first day of June in each fiscal year. Dues of a new member shall not be prorated. ### C. Default in Payment. When any member shall be in default in the payment of his dues for a period of five months from the beginning of the fiscal year (in accordance with V. 5.01), his membership may thereupon be terminated by the Board of Trustees. Thereafter, upon payment of all delinquent sums.
+B. Payment of Dues. Dues shall be payable in advance of such meeting at which elections for the officers of Board of Trustees are held. Dues of a new member shall not be prorated. Members may submit a request for a waiver of their dues to the Vice President for Finance, who shall have the authority to grant or deny such requests.
+
+C. Default in Payment. If dues are not paid by the aforementioned time, the member will not be eligible to vote at meetings of the members, including voting in elections, or to compete at the National Debate Championship until such time that dues are paid in full. When any member shall be in default in the payment of its dues for a period of five months from the beginning of the fiscal year (in accordance with V. 5.01), its membership may thereupon be terminated by the Board of Trustees. A member so terminated shall be reinstated upon the payment of all delinquent sums.
 
 a member so terminated may, in the sole discretion of the Board of Trustees, be reinstated as a member, subject to such fines as the membership may from time to time determine.
 

@@ -387,3 +387,26 @@ Section 5.14 Exceptions
 
 Individual exceptions to any portion of these bylaws must be voted on by the body and approved by all or all but one of the members voting in order to be valid.
 
+Appendix A: Votes of the Body Referred to In These Bylaws
+=========================================================
+
+**Dues**: $100 per school per year
+
+**Fines for Delinquency**: None
+
+Appendix B: Best Practices
+==========================
+
+1\. Floor votes should not affect who wins a debate round. Floor votes generally reflect which team has more friends in the audience, and are often disconnected from which team did the better debating. In order to ensure that debaters who are lesser-known or from a smaller school are not unfairly disadvantaged, floor votes should not affect who wins a debate round.
+
+2\. All tab justifications for speaker scores should be blind (i.e. the person receiving the justification should not be informed of who the person receiving the speaker score is).
+
+3\. Tournaments should have a policy that requires competitors to withdraw consent for recorded rounds to be posted online within 48 hours of the recording. If consent is not withdrawn, the recording will be posted on parlidebate.com. Competitors will retain the right to remove consent after the video has been put online or to deny consent for a recording to be taken in the first place. Competitors must be notified that a recording is being made before the round has started.
+
+4\. Invoices required for team participation at APDA-sanctioned tournaments shall include the following information:
+
+Host school name, followed by the words “Debate Tournament” Dates of the tournament The words “Official Team Invoice” Number of teams invoiced school has officially sent Cost per team, as calculated by the host school Total cost of invoiced school’s teams Host school’s federal tax ID number “Mail To” Information “Bill To” Information A suggested template accompanied the proposal: <https://docs.google.com/document/d/1jz_yakdAEFIIyoufCNG1fYDgm418nibVWS9yCydXWE/edit?hl=en&authkey=CK2C_ng>
+
+5\. Non-title tournaments with a tab observer ought offer debaters the option of verbally justifying tab scratches to the tab observer at some point prior to round one. Tournaments without a tab observer ought likewise give the option of verbal justification to an individual chosen by the tournament. That person ought not be the person on whom the tab scratch is being justified.
+
+6\. All sanctioned APDA tournaments ought implement the use of Lotito/Harris timing in all rounds. 'Lotito/Harris timing' shall be defined as a timing structure in which the 7-minute clock during the Prime Minister Constructive speech shall not begin until the argumentative portion of the speech has commenced. Case construct, Points Of Clarification (if applicable), and the opposition's side selection period (in the event of an opp-choice case) shall all be untimed during the Prime Minister Constructive speech.

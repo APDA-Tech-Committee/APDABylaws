@@ -411,3 +411,5 @@ A suggested template accompanied the proposal: <https://docs.google.com/document
 
 6\. All sanctioned APDA tournaments ought implement the use of Lotito/Harris timing in all rounds. 'Lotito/Harris timing' shall be defined as a timing structure in which the 7-minute clock during the Prime Minister Constructive speech shall not begin until the argumentative portion of the speech has commenced. Case construct, Points Of Clarification (if applicable), and the opposition's side selection period (in the event of an opp-choice case) shall all be untimed during the Prime Minister Constructive speech.
 
+7\. All tournaments should privately ask both teams in finals whether and when they want floor speeches prior to the start of the final round.
+

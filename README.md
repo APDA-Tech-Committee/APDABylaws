@@ -403,8 +403,11 @@ Appendix B: Best Practices
 
 4\. Invoices required for team participation at APDA-sanctioned tournaments shall include the following information:
 
-Host school name, followed by the words “Debate Tournament” Dates of the tournament The words “Official Team Invoice” Number of teams invoiced school has officially sent Cost per team, as calculated by the host school Total cost of invoiced school’s teams Host school’s federal tax ID number “Mail To” Information “Bill To” Information A suggested template accompanied the proposal: <https://docs.google.com/document/d/1jz_yakdAEFIIyoufCNG1fYDgm418nibVWS9yCydXWE/edit?hl=en&authkey=CK2C_ng>
+- Host school name, followed by the words “Debate Tournament” - Dates of the tournament - The words “Official Team Invoice” - Number of teams invoiced school has officially sent - Cost per team, as calculated by the host school - Total cost of invoiced school’s teams - Host school’s federal tax ID number - “Mail To” Information - “Bill To” Information
+
+A suggested template accompanied the proposal: <https://docs.google.com/document/d/1jz_yakdAEFIIyoufCNG1fYDgm418nibVWS9yCydXWE/edit?hl=en&authkey=CK2C_ng>
 
 5\. Non-title tournaments with a tab observer ought offer debaters the option of verbally justifying tab scratches to the tab observer at some point prior to round one. Tournaments without a tab observer ought likewise give the option of verbal justification to an individual chosen by the tournament. That person ought not be the person on whom the tab scratch is being justified.
 
 6\. All sanctioned APDA tournaments ought implement the use of Lotito/Harris timing in all rounds. 'Lotito/Harris timing' shall be defined as a timing structure in which the 7-minute clock during the Prime Minister Constructive speech shall not begin until the argumentative portion of the speech has commenced. Case construct, Points Of Clarification (if applicable), and the opposition's side selection period (in the event of an opp-choice case) shall all be untimed during the Prime Minister Constructive speech.
+

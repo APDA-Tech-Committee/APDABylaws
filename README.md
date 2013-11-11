@@ -413,3 +413,4 @@ A suggested template accompanied the proposal: <https://docs.google.com/document
 
 7\. All tournaments should privately ask both teams in finals whether and when they want floor speeches prior to the start of the final round.
 
+8\. All tournaments should specify the conditions, composition, and size of the break prior to the beginning of their tournament (e.g., prior to the start of round one)

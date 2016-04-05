@@ -428,3 +428,5 @@ A suggested template accompanied the proposal: <https://docs.google.com/document
 
 14\. No later than the date when a tournament is closing preliminary reg, all tournaments should post which meals they will be providing at no-cost, and what will be served for each meal, including any dietary restrictions that will not be satisfied at a given meal. Additionally, at that time, the tournament must disclose what measures will be taken to provide food for those with dietary restrictions, religious considerations, and allergies. Labels on food should be an expected part of this process. If a cash stipend is to be offered, the tournament must disclose the amount of the stipend and a nearby restaurant or store that provides a meal for the noted amount that will satisfy the debaters' needs. This stipend should be granted at the time of reg check in.
 
+15\. Tournaments ought have policies that discourage judges from communicating, verbally or non-verbally, with other judges while a debate is occurring.
+

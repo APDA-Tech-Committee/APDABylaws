@@ -424,3 +424,5 @@ A suggested template accompanied the proposal: <https://docs.google.com/document
 
 12\. Tournaments that allow discretionary scratches should allow only team scratches, as opposed to a combination of team and school scratches. A team scratch shall be a scratch chosen and applied to a team of debaters. A school scratch shall be defined as a scratch chosen by and applied to an entire school. This shall not be interpreted to apply to tab scratches.
 
+13\. All regular season tournaments should instruct judges to deliver open adjudication and feedback in non-elimination rounds after the round and after they have signed their ballots. Judges should provide at least the decision, speaks, ranks, a discussion of the reason for the decision, and constructive criticism for the debaters in the round.
+

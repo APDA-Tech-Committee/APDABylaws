@@ -422,3 +422,5 @@ A suggested template accompanied the proposal: <https://docs.google.com/document
 
 11\. All tournaments using the standard APDA scale should allow judges to assign quarter-points. Tab rooms should require judges who assign speaker points greater than or equal to 26.75 to justify those speaker scores.
 
+12\. Tournaments that allow discretionary scratches should allow only team scratches, as opposed to a combination of team and school scratches. A team scratch shall be a scratch chosen and applied to a team of debaters. A school scratch shall be defined as a scratch chosen by and applied to an entire school. This shall not be interpreted to apply to tab scratches.
+

@@ -305,6 +305,8 @@ B. Sanctioning Criteria and Eligibility.
 
 2\. If a member that has hosted an APDA-sanctioned tournament requests that one of its future tournaments be sanctioned by APDA, the member must disclose the number of competing teams and novice debaters at their most recent tournament, pursuant to Section 5.10 E. Disclosure should be made to the ex officio members of the Board of Trustees, and must take place no later than 2 weeks prior to the meeting at which the member is requesting an APDA-sanction for its tournament. The board may grant extensions on a case-by-case basis.
 
+Each sanctioned tournament shall provide to the Board a list of every competitor in attendance, and a list of every institution which had at least one two-person team competing at the tournament.
+
 C. Directions.
 
 1\. Teams hosting APDA-sanctioned tournaments must clearly indicate in their invitations if they plan to impose late fees and other punitive measures on attending teams that do not pay registration fees on time.

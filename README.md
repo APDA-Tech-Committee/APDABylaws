@@ -424,7 +424,7 @@ Appendix B: Best Practices
 
 2\. All tab justifications for speaker scores should be blind (i.e. the person receiving the justification should not be informed of who the person receiving the speaker score is).
 
-3\. Tournaments should have a policy that requires competitors to withdraw consent for recorded. rounds to be posted online, within 48 hours of the recording. If consent is not withdrawn, the recording will be posted on parlidebate.com. Competitors will retain the right to remove consent after the video has been put online or to deny consent for a recording to be taken in the first place. Competitors must be notified that a recording is being made before the round has started.
+3\. Tournaments should have a policy that requires competitors to consent to rounds being recorded. Consent must be obtained from all competitors prior to a video being posted online, and competitors can choose to defer consent to a later date. Competitors will retain the right to remove consent after the video has been put online or to deny consent for a recording to be taken in the first place. Competitors must be notified that a recording is being made before the round has started.
 
 4\. Invoices required for team participation at APDA-sanctioned tournaments shall include the following information:
 

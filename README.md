@@ -442,3 +442,5 @@ B) Electronic Data The full speaker tab (including novice status), the full team
 
 16\. Tournaments should have tab observers approved by the APDA Board.
 
+17\. Tournaments should aim to announce all speaker awards, novice and varsity, as well as the novice break at the same time that the varsity break is announced.
+

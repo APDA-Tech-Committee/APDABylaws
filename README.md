@@ -323,6 +323,12 @@ C. Directions.
 
 Schools intending to require prepayment for their tournament(s) must announce so at scheduling or in its official tournament bid to the Board of Trustees.
 
+D. Meals
+
+Starting on October 1, 2017, tournaments that occur on Friday and Saturday must provide at least dinner on Friday and breakfast and lunch on Saturday at no cost. Tournaments not providing dinner or lunch will be fined $10 per team per meal not provided. Tournaments not providing breakfast will be fined $5 per team. Revenues collected in the above way will be set aside for the provision of financial assistance to individuals who cannot afford food at tournaments that do not provide it, to be administered by the Equal Opportunity Facilitator Committee.
+
+Tournaments may appeal to the board for an exemption to this fee two (2) weeks in advance of their tournament. The decision of the board may be overturned by a two-thirds vote of the body in the event an exemption is granted by the board. The body may provide its own exemption with a simple majority vote.
+
 E. Other Tournaments
 
 APDA shall, by majority vote of the members, determine the host of the APDA Novice Tournament(s). It shall be held in the fall semester.

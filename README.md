@@ -383,6 +383,11 @@ Section 5.14 Exceptions
 
 Individual exceptions to any portion of these bylaws must be voted on by the body and approved by all or all but one of the members voting in order to be valid.
 
+Section 5.15 The Kyle Bean Award
+--------------------------------
+
+APDA shall sponsor the Kyle Bean Award in order to recognize individuals who have changed the league by contributing to a culture of friendliness and amicability among debaters. This award shall not be based on competitive success, but will be awarded to an individual who has made the league a better place by debating for the enjoyment of the activity, rather than competitive success. The selection of the committee to select the recipient, the nomination process for candidates to receive the award, and all other particulars related to the assignment of the award shall follow the same procedure as selecting the recipient of the Distinguished service award as outlined in sections 5.13B-E, except the VP Finance will fill the role of the VP Operations.
+
 Appendix A: Votes of the Body Referred to In These Bylaws
 =========================================================
 

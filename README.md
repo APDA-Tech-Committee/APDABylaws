@@ -22,7 +22,9 @@ Article II Members
 Section 2.01 Who Shall Be Members
 ---------------------------------
 
-Any speech or debating organization at a community college, junior college, four-year college, or university in the United States, its commonwealths, districts and territories, or in the Dominion of Canada, shall be eligible to become a member of APDA. Membership in APDA shall be contingent upon the payment of dues prescribed by this status and approval by the Board of Trustees. Section 2.02 Transfer, Term and Termination of Membership
+Any speech or debating organization at a community college, junior college, four-year college, or university in the United States, its commonwealths, districts and territories, or in the Dominion of Canada, shall be eligible to become a member of APDA. Membership in APDA shall be contingent upon the payment of dues prescribed by this status and approval by the Board of Trustees. Membership to APDA shall be allocated to educational institutions, and no more than one debating institution shall receive membership per institution.
+
+Section 2.02 Transfer, Term and Termination of Membership
 ---------------------------------------------------------
 
 Membership in APDA shall not be transferable. Notwithstanding the foregoing, any member, after having fulfilled all obligations to the Corporation, may resign by written notice to the Vice President for Operations of APDA (any such resignation to take effect as specified therein, or if not specified, upon receipt by the Vice President for Operations), and any member may be removed or suspended at any time by a two-thirds vote of the other members. Any member of APDA so removed or suspended may be reinstated by a majority vote of the membership at a meeting of the body following the initial suspension.

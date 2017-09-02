@@ -464,3 +464,4 @@ B) Electronic Data The full speaker tab (including novice status), the full team
 
 17\. Tournaments should aim to announce all speaker awards, novice and varsity, as well as the novice break at the same time that the varsity break is announced.
 
+18\. Tournaments should include the following documents in their tab packets: (a) Responsibilities of the Judge – <https://puu.sh/voq60/76cc64c592.pdf> (b) RFD Guide – <https://puu.sh/vmxTB/c8aec67d23.pdf> (c) Speaker scale – <https://puu.sh/vuSwG/f97816c3fd.pdf>

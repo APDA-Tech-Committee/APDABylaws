@@ -466,3 +466,4 @@ B) Electronic Data The full speaker tab (including novice status), the full team
 
 19\. Tournaments should solicit optional, anonymous demographic and experiential survey forms from competitors, judges, and attendees near the end of tournaments. The forms will be handed out at the end of the final preliminary round to judges and competitors, who will turn them in at GA. The surveys will be given to the APDA Board, who will have discretion over how the information is used.
 
+20\. Tournaments should attempt to utilize the judges that are available for any given round, including paneling rounds and assigning judges as non-voting wings on a panel.

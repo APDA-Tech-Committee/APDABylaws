@@ -4,9 +4,7 @@ title: APDA Bylaws
 
 By-Laws of The American Parliamentary Debate Association, Inc.
 
-Also found here: <https://www.dropbox.com/home?preview=APDA+Bylaws+Updated+Nationals+2016.docx>
-
-Last updated September 2, 2017 (reflecting changes up to Hopkins)
+Last updated February 3, 2018 (reflecting changes up to Rutgers)
 
 Article I Offices
 =================
@@ -434,7 +432,7 @@ Appendix B: Best Practices
 
 6\. All sanctioned APDA tournaments ought to implement the use of Lotito/Harris timing in all rounds. 'Lotito/Harris timing' shall be defined as a timing structure in which the 7-minute clock during the Prime Minister Constructive speech shall not begin until the argumentative portion of the speech has commenced. Case construct, Points Of Clarification (if applicable), and the opposition's side selection period (in the event of an opp-choice case) shall all be untimed during the Prime Minister Constructive speech.
 
-7\. All tournaments should privately ask both teams in finals whether and when they want floor speeches prior to the start of the final round.
+7\. All Tournaments should privately ask both teams in finals whether and when they want floor speeches prior to the start of the final round.
 
 8\. All tournaments should specify the conditions, composition, and size of the break prior to the beginning of their tournament (e.g., prior to the start of round one).
 

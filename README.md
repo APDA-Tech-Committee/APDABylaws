@@ -472,3 +472,4 @@ B) Electronic Data The full speaker tab (including novice status), the full team
 
 20\. Tournaments should attempt to utilize the judges that are available for any given round, including paneling rounds and assigning judges as non-voting wings on a panel.
 
+21\. All tournaments should designate a team consisting of two seeded debaters a 'full seed', and a team consisting of exactly one seeded debater a 'half seed'. A 'seeded debater' shall be a debater qualified to the National Championship in the current season. Schools may designate any remaining unseeded team with at least one debater from that school a 'free seed'. Tournaments should aim to ensure, in descending priority order, that in Round 1, (1) no full seed shall debate a full seed, (2) no full seed shall debate a half seed, (3) no full seed shall debate a free seed, (4) no half seed shall debate a half seed, (5) no half seed shall debate a free seed, and (6) no free seed shall hit another free seed.

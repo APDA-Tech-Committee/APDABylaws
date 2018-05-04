@@ -2,10 +2,6 @@
 title: APDA Bylaws
 ---
 
-By-Laws of The American Parliamentary Debate Association, Inc.
-
-Last updated April 22, 2018 (reflecting changes up to Nationals)
-
 Article I Offices
 =================
 
@@ -358,14 +354,14 @@ Each member with four or fewer qualified individuals may sponsor at most three u
 
 D. Qualifying Underrepresented Group Tournaments
 
-1\. Definitions. Underrepresented group tournaments, as those defined in this subsection, specifically seek to mitigate systemic exclusion in parliamentary debate. A gender minority tournament is a tournament which does not permit individuals who self-identify as cisgender men to compete. A people of color tournament is a tournament which does not permit individuals who self-identify as white to compete. 2\. Determination of Eligibility. The member institution hosting the tournament relinquishes the authority to determine the gender or racial identity of any debater; debater registration for such tournaments shall be based on an honor system. 3\. Qualifying Status. If an underrepresented group tournament would otherwise be qualifying under Section 5.09.c.1, it shall still be qualifying for Club of the Year points, notwithstanding 5.09.c.1.a, if and only if the member institution hosting the tournament publicly discloses their intent to host a qualifying underrepresented group tournament at least one week prior to the meeting at which the vote of the body on the schedule for that tournament will take place.
+1\. Definitions. Underrepresented group tournaments, as those defined in this subsection, specifically seek to mitigate systemic exclusion in parliamentary debate. A gender minority tournament is a tournament which does not permit individuals who self-identify as cisgender men to compete. A people of color tournament is a tournament which does not permit individuals who self-identify as white to compete. 2. Determination of Eligibility. The member institution hosting the tournament relinquishes the authority to determine the gender or racial identity of any debater; debater registration for such tournaments shall be based on an honor system. 3. Qualifying Status. If an underrepresented group tournament would otherwise be qualifying under Section 5.09.c.1, it shall still be qualifying for Club of the Year points, notwithstanding 5.09.c.1.a, if and only if the member institution hosting the tournament publicly discloses their intent to host a qualifying underrepresented group tournament at least one week prior to the meeting at which the vote of the body on the schedule for that tournament will take place.
 
 E. Expelled Competitors
 
 In order to permit tournament hosts to comply with Section 5.09.c.1.a of these Bylaws, the President and the Secretary of the Equal Opportunity Facilitator Program shall keep a list of debaters who have been banned or expelled from member organizations, as defined in Section 2.01. Any member organization that has banned or expelled an individual shall be given the opportunity, at their discretion, to release the name of said individual, but not the reason(s) for banishment, to the EOF Secretary and the President. The list may only contain the names given to the EOF Secretary and the President by member organizations. Any member organization running a tournament shall, upon request, be given said list of banned or expelled individuals. Preventing any individual on said list, or any other individual who does not belong to a member organization, from competing, although not required, shall not put a tournament in violation of Section 5.09.c.1.a.
 
-Section 5.10. Speaker, Team, Club and Novice of the Year
---------------------------------------------------------
+Section 5.10 Speaker, Team, Club and Novice of the Year
+-------------------------------------------------------
 
 Each year, APDA shall tabulate and present awards at the Championship for the Speaker of the Year, Team of the Year, Novice of the Year, and Club of the Year. Only individuals and teams eligible to qualify for and compete at the Championship shall be eligible for these awards.
 
@@ -415,14 +411,14 @@ Section 5.15 The Kyle Bean Award
 APDA shall sponsor the Kyle Bean Award in order to recognize individuals who have changed the league by contributing to a culture of friendliness and amicability among debaters. This award shall not be based on competitive success, but will be awarded to an individual who has made the league a better place by debating for the enjoyment of the activity, rather than competitive success. The selection of the committee to select the recipient, the nomination process for candidates to receive the award, and all other particulars related to the assignment of the award shall follow the same procedure as selecting the recipient of the Distinguished service award as outlined in sections 5.13B-E, except the VP Finance will fill the role of the VP Operations.
 
 Appendix A: Votes of the Body Referred to In These Bylaws
-=========================================================
+---------------------------------------------------------
 
 **Dues**: $100 per school per year
 
 **Fines for Delinquency**: None
 
 Appendix B: Best Practices
-==========================
+--------------------------
 
 1\. Floor votes should not affect who wins a debate round. Floor votes generally reflect which team has more friends in the audience, and are often disconnected from which team did the better debating. In order to ensure that debaters who are lesser-known or from a smaller school are not unfairly disadvantaged, floor votes should not affect who wins a debate round.
 
@@ -432,7 +428,15 @@ Appendix B: Best Practices
 
 4\. Invoices required for team participation at APDA-sanctioned tournaments shall include the following information:
 
-- Host school name, followed by the words “Debate Tournament” - Dates of the tournament - The words “Official Team Invoice” - Number of teams invoiced school has officially sent - Cost per team, as calculated by the host school - Total cost of invoiced school’s teams - Host school’s federal tax ID number - “Mail To” Information - “Bill To” Information
+- Host school name, followed by the words “Debate Tournament”
+- Dates of the tournament
+- The words “Official Team Invoice”
+- Number of teams invoiced school has officially sent
+- Cost per team, as calculated by the host school
+- Total cost of invoiced school’s teams
+- Host school’s federal tax ID number
+- “Mail To” Information
+- “Bill To” Information
 
 5\. Non-title tournaments with a tab observer ought offer debaters the option of verbally justifying tab scratches to the tab observer at some point prior to round one. Tournaments without a tab observer ought likewise give the option of verbal justification to an individual chosen by the tournament. That person ought not be the person on whom the tab scratch is being justified.
 
@@ -450,7 +454,14 @@ B) Electronic Data The full speaker tab (including novice status), the full team
 
 10\. Sanctioned tournaments should post in the APDAweb forum the results of their tournament by 11:59 PM on the Monday after the tournament. As a reminder, these results may include no ties. These results should include:
 
-- A thank you to the dinos who attended the tournament, as well as a list of those who did so. - The number of teams which competed in more than half of the preliminary rounds, including no more than one swing team, provided that the swing team is allowed to win rounds and move through the bracket. Ironman teams are considered half a team for the purposes of the count. - The number of novices who competed in more than half the preliminary rounds. - An ordered list of at least the top ten novice speakers, including the school, team, and speaker points of each, as well as the methods used to break any ties. - An ordered list of at least the top five novice teams, including the names of the debaters, their school(s), their preliminary round record, their total speaker points, and the methods used to break any ties. This list should incorporate the results of novice outrounds, including the decision (e.g. "3-2") and the team each team dropped to (excepting the winner of novice outrounds and any novice teams which are included in the varsity break). - An ordered list of at least the top ten varsity speakers, including novice status if it is relevant, as well as the school, team, and speaker points of each, and the method used to break any ties. - An ordered list of at least the teams which made the varsity break, including the names of the debaters, their school(s), their preliminary round record, their total speaker points, and the methods used to break any ties. This list should incorporate the results of varsity outrounds, including the decision and the team each team dropped to (excepting the champions). - The government team in the final round and the case statement of the case they ran. If the tournament does not involve cases, the motion and model used in the final round should be listed instead. If the case is opp-choice, the side chosen by the opposition should be listed. If the case was tight-called or spec-called, that should be listed. If the case was counter-cased, that should be listed in addition to the opposition's countercase. If a team in the final round requests that some of the information about the final round case not be posted, the tournament should comply with their request.
+- A thank you to the dinos who attended the tournament, as well as a list of those who did so.
+- The number of teams which competed in more than half of the preliminary rounds, including no more than one swing team, provided that the swing team is allowed to win rounds and move through the bracket. Ironman teams are considered half a team for the purposes of the count.
+- The number of novices who competed in more than half the preliminary rounds.
+- An ordered list of at least the top ten novice speakers, including the school, team, and speaker points of each, as well as the methods used to break any ties.
+- An ordered list of at least the top five novice teams, including the names of the debaters, their school(s), their preliminary round record, their total speaker points, and the methods used to break any ties. This list should incorporate the results of novice outrounds, including the decision (e.g. "3-2") and the team each team dropped to (excepting the winner of novice outrounds and any novice teams which are included in the varsity break).
+- An ordered list of at least the top ten varsity speakers, including novice status if it is relevant, as well as the school, team, and speaker points of each, and the method used to break any ties.
+- An ordered list of at least the teams which made the varsity break, including the names of the debaters, their school(s), their preliminary round record, their total speaker points, and the methods used to break any ties. This list should incorporate the results of varsity outrounds, including the decision and the team each team dropped to (excepting the champions).
+- The government team in the final round and the case statement of the case they ran. If the tournament does not involve cases, the motion and model used in the final round should be listed instead. If the case is opp-choice, the side chosen by the opposition should be listed. If the case was tight-called or spec-called, that should be listed. If the case was counter-cased, that should be listed in addition to the opposition's countercase. If a team in the final round requests that some of the information about the final round case not be posted, the tournament should comply with their request.
 
 11\. Tournaments that allow discretionary scratches should allow only team scratches, as opposed to a combination of team and school scratches. A team scratch shall be a scratch chosen and applied to a team of debaters. A school scratch shall be a scratch chosen by and applied to an entire school. This shall not be interpreted to apply to tab scratches.
 

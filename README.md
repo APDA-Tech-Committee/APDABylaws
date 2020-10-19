@@ -125,6 +125,8 @@ Section 2.18 Who Shall be Eligible to Vote
 
 A. Generally. Only those APDA members who have had at least 2 debaters compete in or attend at least three APDA-sanctioned tournaments during the course of the current academic year shall be eligible to vote at meetings of members. For the first two special meetings of each academic year, as defined in Section 2.05 of these Bylaws, eligibility to vote shall be determined based on tournament attendance during the previous academic year.
 
+****As a result of COVID-19, all members in good standing as of April 1st, 2020, shall be considered to have met the requirement of having had 2 debaters attend 3 tournaments in the 2020-2021 season. In addition, any organization which becomes an APDA member in good standing subsequent to April 1st, 2020 but prior to September 1st, 2021 shall be considered to have met the requirement of having had 2 debaters attend 3 tournaments in the 2020-2021 season**
+
 B. Elections. Any member wishing to vote for the election of APDA’s officers must disclose the name of the person who will be casting the member’s vote. If a member cannot agree on the person who will be casting the member’s vote, the member will not be able to vote until such time that the conflict is resolved by the individuals in question or team seniority is proven by one individual to the presiding officer.
 
 Article III Board of Trustees

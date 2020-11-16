@@ -414,6 +414,21 @@ Section 5.15 The Kyle Bean Award
 
 APDA shall sponsor the Kyle Bean Award in order to recognize individuals who have changed the league by contributing to a culture of friendliness and amicability among debaters. This award shall not be based on competitive success, but will be awarded to an individual who has made the league a better place by debating for the enjoyment of the activity, rather than competitive success. The selection of the committee to select the recipient, the nomination process for candidates to receive the award, and all other particulars related to the assignment of the award shall follow the same procedure as selecting the recipient of the Distinguished service award as outlined in sections 5.13B-E, except the VP Finance will fill the role of the VP Operations.
 
+Section 5.16 Exceptions Related to COVID
+----------------------------------------
+
+The following section is only applicable to the 2020-2021 season and takes priority over all other language contained in this document.
+
+A. Preserving Competitive Eligibility. As a result of COVID-19, Spring 2020 (01/10/2020 till 04/25/2020) will not count as a semester of eligibility used for any debater. Moreover, the affiliation of debaters held in Spring 2020, will be preserved for Fall 2020 (9/4/2020 till 12/5/2020) and Spring 2021 (1/10/2021 till 4/25-2021) unless changed via a reaffiliation exemption granted by the Board or via transferring of schools.
+
+B. Preserving Voting Eligibility. As a result of COVID-19, all members in good standing as of April 1st, 2020, shall be considered to have met the requirement of having had 2 debaters attend 3 tournaments in the 2020-2021 season. In addition, any organization which becomes an APDA member in good standing subsequent to April 1st, 2020 but prior to September 1st, 2021 shall be considered to have met the requirement of having had 2 debaters attend 3 tournaments in the 2020-2021 season.
+
+C. Competitive eligibility. A competitor is eligible to compete in the 2020-2021 season if they had eligibility in Spring 2020 and they were affiliated with a member institution in Spring 2020.
+
+D. Club of the Year. COTY shall not be determined for the 2020-2021 academic year.
+
+E. Novice of the year. NOTY shall not be determined for the 2020-2021 academic year.
+
 Appendix A: Votes of the Body Referred to In These Bylaws
 ---------------------------------------------------------
 

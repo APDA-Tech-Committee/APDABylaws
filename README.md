@@ -429,6 +429,8 @@ D. Club of the Year. COTY shall not be determined for the 2020-2021 academic yea
 
 E. Novice of the year. NOTY shall not be determined for the 2020-2021 academic year.
 
+F. Nationals Qualification. An individual or individuals may be sponsored to compete at the 2021 National Championship if that individual is qualified by: (1) Earning a cumulative total of 10 points whereas winning a sanctioned tournament earns 12.5 points, finaling earns 10 points, semifinaling earns 7.5 points, quarterfinaling earns 5 points, octofinaling earns 2.5 points, and double octofinaling earns 1.25 points; (2) Advancing to the quarterfinal round or being one of the two highest-ranking teams from the United States at the North American Debate Championships during the 2020-2021 season; (3) Advancing to the semifinal round at the Yale IV; or (4) having qualified for the National Championship during the 2019-2020 season.
+
 Appendix A: Votes of the Body Referred to In These Bylaws
 ---------------------------------------------------------
 

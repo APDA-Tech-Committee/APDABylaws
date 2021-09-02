@@ -498,6 +498,8 @@ B) Electronic Data The full speaker tab (including novice status), the full team
 
 13\. All tournaments, in their invitations, should disclose which meals they will be providing at no cost, what will be served for each meal, and any dietary restrictions that will not be satisfied by each provided meal. Additionally, no later than the date when a tournament is closing preliminary registration, the tournament must disclose what measures will be taken to provide food for those with dietary restrictions, religious considerations, and allergies; it is recommended that tournaments designate a point person for special dietary needs. Labels on food should be an expected part of this process. If a cash stipend is to be offered to individuals whose dietary needs are not met by the tournament menu, the tournament must disclose the amount of the stipend and a nearby restaurant or store that provides a meal for the noted amount that will satisfy the debaters’ needs. This stipend should be rendered to tournament attendees at the time of tournament check-in.
 
+If a tournament is online, Best Practice 13 does not apply.
+
 14\. Tournaments ought to have policies that discourage judges from communicating, verbally or non-verbally, with other judges while a debate is occurring.
 
 15\. Tournaments should have tab observers approved by the APDA Board.

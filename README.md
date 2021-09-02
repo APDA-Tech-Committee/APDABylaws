@@ -153,7 +153,7 @@ B. Other Trustees. Other trustees shall be divided into two classes, hereby desi
 
 C. The initial Board of Trustees shall be comprised of those trustees named in the Certificate of Incorporation. Thereafter, subject to the provision of Section 3.03 A and B, the officers of the Board shall be elected at the Elections Meeting and the Class A and B trustees shall be elected at the Annual Meeting of the members as provided in by Section 2.13, and each shall continue in office until their successor is elected or qualified and the Annual Meeting has concluded, or until their death, resignation, or removal from office.
 
-D. Trustees in Class A and Class B shall not be enrolled in any member school and may not participate in any APDA sanctioned tournament and may not compete for or serve as the coach of any member institution. If a trustee violates these regulations, they may be removed from office by a unanimous vote of the other members of the Board of Trustees. The outcome of this vote may be appealed to the membership at large at any meeting that is called, pursuant to Section 2.07.
+D. Trustees in Class A and Class B shall not be competing for any member school and may not participate in any APDA sanctioned tournament and may not compete for or serve as the coach of any member institution. If a trustee violates these regulations, they may be removed from office by a unanimous vote of the other members of the Board of Trustees. The outcome of this vote may be appealed to the membership at large at any meeting that is called, pursuant to Section 2.07.
 
 Section 3.04 Newly Created Trusteeships and Vacancies
 -----------------------------------------------------

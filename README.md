@@ -335,6 +335,10 @@ APDA shall, by majority vote of the members, determine the host of the APDA Novi
 
 APDA shall, by majority vote of the members, determine the host of the Pro-Ams Tournament. It shall be held in the fall semester. The members may, by majority vote, elect to schedule a second Pro-Ams tournament in the spring semester. The host of such tournament shall be determined in the same way as the fall tournament.
 
+F. Online Tournaments.
+
+In the event that the sanctioned schedule has tournaments that are to be held solely online, there shall only be one (1) sanctioned tournament per weekend, to be sanctioned a tournament must have at least eight (8) teams compete in more than half of the in-rounds, be held on either Discord or Zoom, and not charge more than $30 in registration fees. 5.08\[D\] shall not apply to online tournaments.
+
 Section 5.09 National Debate Championship
 -----------------------------------------
 

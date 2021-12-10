@@ -331,7 +331,7 @@ Tournaments shall, as a portion of registration forms and documentation, ask tha
 
 E. Other Tournaments
 
-APDA shall, by majority vote of the members, determine the host of the APDA Novice Tournament(s). It shall be held in the fall semester.
+APDA shall, by majority vote of the members, determine the host of the APDA Novice Tournament(s). It shall be held in the fall semester. The members may, by majority vote, elect to schedule a second Novice Tournament(s) in the spring semester. The host of such tournament shall be determined in the same way as the fall tournament.
 
 APDA shall, by majority vote of the members, determine the host of the Pro-Ams Tournament. It shall be held in the fall semester. The members may, by majority vote, elect to schedule a second Pro-Ams tournament in the spring semester. The host of such tournament shall be determined in the same way as the fall tournament.
 

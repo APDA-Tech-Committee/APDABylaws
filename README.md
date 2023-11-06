@@ -471,7 +471,7 @@ Appendix B: Best Practices
 - “Mail To” Information
 - “Bill To” Information
 
-5\. Non-title tournaments with a tab observer ought offer debaters the option of verbally justifying tab scratches to the tab observer at some point prior to round one. Tournaments without a tab observer ought likewise give the option of verbal justification to an individual chosen by the tournament. That person ought not be the person on whom the tab scratch is being justified.
+5\. Non-title tournaments ought offer debaters the option of justifying tab scratches to the debater’s choice of either the tab observer, equity officers, or the tab director (or designee thereof) at some point prior to round one. The person approving the scratch ought not be the person on whom the tab scratch is being justified.
 
 6\. During rounds at all sanctioned APDA tournaments, the tab director may choose to cap points of clarification and/or case construct at a total of at most 15 minutes in maximum length, though tournaments may elect to set this cap to a lower time period should they wish. After this period, judges should be instructed to start the 7-minute timer on the Prime Minister Constructive speech. Unless this maximum length of time is reached, judges ought not start the 7-minute clock on the Prime Minister Constructive speech until the argumentative portion of the speech has commenced. Tournaments should inform judges and competitors that government teams have the right to cut Points of Clarification off at any point.
 

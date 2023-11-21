@@ -425,7 +425,7 @@ APDA shall sponsor the Kyle Bean Award in order to recognize individuals who hav
 Section 5.16 Exceptions Related to COVID
 ----------------------------------------
 
-The following section is only applicable to the 2020-2021 season and takes priority over all other language contained in this document.
+The following section is only applicable to the 2020-2021 season (with exception of F, which will only be applicable to the 2022-23 season) and takes priority over all other language contained in this document.
 
 A. Preserving Competitive Eligibility. As a result of COVID-19, Spring 2020 (01/10/2020 till 04/25/2020) will not count as a semester of eligibility used for any debater. Moreover, the affiliation of debaters held in Spring 2020, will be preserved for Fall 2020 (9/4/2020 till 12/5/2020) and Spring 2021 (1/10/2021 till 4/25-2021) unless changed via a reaffiliation exemption granted by the Board or via transferring of schools.
 

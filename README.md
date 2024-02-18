@@ -477,11 +477,7 @@ Appendix B: Best Practices
 
 6\. All tournaments should specify the conditions, composition, and size of the break prior to the beginning of their tournament (e.g., prior to the start of round one).
 
-9\. Sanctioned tournaments should provide certain tab data to the APDA Board by 11:59 PM eastern standard time on the second Sunday after the tournament. Data can be provided via an email to board@apdaweb.org, by giving a copy to a tab observer who will give it to the board, by physically giving a copy of the tab data to a board member, or by mailing a copy to the President of APDA. One of the following two sets of data must be provided:
-
-A) Physical Data Copies or originals of all tab cards, the pairings for each round (including out-rounds and out-rounds judging), and the results of all outrounds (including the decisions, e.g. "5-4", and the sides of each team in each round). Tournaments which select this option are encouraged to submit a full speaker tab.
-
-B) Electronic Data The full speaker tab (including novice status), the full team tab, the pairings for each round (including out-rounds and out-rounds judging), and the results of all outrounds (including the decisions and the sides of each team in each round).
+9\. Sanctioned tournaments should provide certain tab data to the APDA Board by 11:59 PM eastern standard time on the second Sunday after the tournament. Such Data shall be submitted electronically and include: The full speaker tab (including novice status), the full team tab, the pairings for each round (including out-rounds and out-rounds judging), and the results of all outrounds (including the decisions and the sides of each team in each round).
 
 10\. Sanctioned tournaments should post in the APDAweb forum the results of their tournament by 11:59 PM on the Monday after the tournament. As a reminder, these results may include no ties. These results should include:
 

@@ -482,7 +482,7 @@ Appendix B: Best Practices
 10\. Sanctioned tournaments should post in the APDAweb forum the results of their tournament by 11:59 PM on the Monday after the tournament. As a reminder, these results may include no ties. These results should include:
 
 - A thank you to the dinos who attended the tournament, as well as a list of those who did so.
-- The number of teams which competed in more than half of the preliminary rounds, including no more than one swing team, provided that the swing team is allowed to win rounds and move through the bracket. Ironman teams are considered half a team for the purposes of the count.
+- The number of teams which competed in more than half of the preliminary rounds, Ironman teams are considered half a team for the purposes of the count.
 - The number of novices who competed in more than half the preliminary rounds.
 - An ordered list of at least the top ten novice speakers, including the school, team, and speaker points of each, as well as the methods used to break any ties.
 - An ordered list of at least the top five novice teams, including the names of the debaters, their school(s), their preliminary round record, their total speaker points, and the methods used to break any ties. This list should incorporate the results of novice outrounds, including the decision (e.g. "3-2") and the team each team dropped to (excepting the winner of novice outrounds and any novice teams which are included in the varsity break).
@@ -504,7 +504,7 @@ Appendix B: Best Practices
 
 17\. Tournaments should aim to announce all speaker awards, novice and varsity, as well as the novice break at the same time that the varsity break is announced.
 
-18\. Tournaments should include the following documents in their tab packets: (a) Responsibilities of the Judge – <https://puu.sh/voq60/76cc64c592.pdf> (b) RFD Guide – <https://puu.sh/vmxTB/c8aec67d23.pdf> (c) \[Speaker Scale\](https://docs.google.com/document/d/1yptW79G1oL9mNDhCPcuZf0zwibPtz05-Xg6qjGjC9FU/edit#heading=h.yol2z5jxosjn)
+18\. Tournaments should include the following document in their tab packets: \[Speaker Scale\](https://docs.google.com/document/d/1yptW79G1oL9mNDhCPcuZf0zwibPtz05-Xg6qjGjC9FU/edit#heading=h.yol2z5jxosjn)
 
 17\. Tournaments should attempt to utilize the judges that are available for any given round, including paneling rounds and assigning judges as non-voting wings on a panel.
 

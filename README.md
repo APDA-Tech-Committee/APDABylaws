@@ -455,9 +455,7 @@ Appendix A: Votes of the Body Referred to In These Bylaws
 Appendix B: Best Practices
 --------------------------
 
-1\. Floor votes should not affect who wins a debate round. Floor votes generally reflect which team has more friends in the audience, and are often disconnected from which team did the better debating. In order to ensure that debaters who are lesser-known or from a smaller school are not unfairly disadvantaged, floor votes should not affect who wins a debate round.
-
-2\. All tab justifications for speaker scores should be blind (i.e. the person receiving the justification should not be informed of who the person receiving the speaker score is).
+1\. 2\. All tab justifications for speaker scores should be blind (i.e. the person receiving the justification should not be informed of who the person receiving the speaker score is).
 
 3\. Tournaments should have a policy that requires competitors to consent to rounds being recorded. Consent must be obtained from all competitors prior to a video being posted online, and competitors can choose to defer consent to a later date. Competitors will retain the right to remove consent after the video has been put online or to deny consent for a recording to be taken in the first place. Competitors must be notified that a recording is being made before the round has started.
 
@@ -477,9 +475,7 @@ Appendix B: Best Practices
 
 6\. During rounds at all sanctioned APDA tournaments, the tab director may choose to cap points of clarification and/or case construct at a total of at most 15 minutes in maximum length, though tournaments may elect to set this cap to a lower time period should they wish. After this period, judges should be instructed to start the 7-minute timer on the Prime Minister Constructive speech. Unless this maximum length of time is reached, judges ought not start the 7-minute clock on the Prime Minister Constructive speech until the argumentative portion of the speech has commenced. Tournaments should inform judges and competitors that government teams have the right to cut Points of Clarification off at any point.
 
-7\. Tournaments intending to allow for floor speeches should privately ask both teams in finals whether and when they want floor speeches prior to the start of the final round.
-
-8\. All tournaments should specify the conditions, composition, and size of the break prior to the beginning of their tournament (e.g., prior to the start of round one).
+6\. All tournaments should specify the conditions, composition, and size of the break prior to the beginning of their tournament (e.g., prior to the start of round one).
 
 9\. Sanctioned tournaments should provide certain tab data to the APDA Board by 11:59 PM eastern standard time on the second Sunday after the tournament. Data can be provided via an email to board@apdaweb.org, by giving a copy to a tab observer who will give it to the board, by physically giving a copy of the tab data to a board member, or by mailing a copy to the President of APDA. One of the following two sets of data must be provided:
 
@@ -514,9 +510,7 @@ B) Electronic Data The full speaker tab (including novice status), the full team
 
 18\. Tournaments should include the following documents in their tab packets: (a) Responsibilities of the Judge – <https://puu.sh/voq60/76cc64c592.pdf> (b) RFD Guide – <https://puu.sh/vmxTB/c8aec67d23.pdf> (c) \[Speaker Scale\](https://docs.google.com/document/d/1yptW79G1oL9mNDhCPcuZf0zwibPtz05-Xg6qjGjC9FU/edit#heading=h.yol2z5jxosjn)
 
-19\. Tournaments should solicit optional, anonymous demographic and experiential survey forms from competitors, judges, and attendees near the end of tournaments. The forms will be handed out at the end of the final preliminary round to judges and competitors, who will turn them in at GA. The surveys will be given to the APDA Board, who will have discretion over how the information is used.
-
-20\. Tournaments should attempt to utilize the judges that are available for any given round, including paneling rounds and assigning judges as non-voting wings on a panel.
+17\. Tournaments should attempt to utilize the judges that are available for any given round, including paneling rounds and assigning judges as non-voting wings on a panel.
 
 21\. Tournaments should offer debaters the opportunity to justify a clash against another debater to the tab staff, the tournament observer, or the tournament equity officers. The justification bar for a debater clash ought to be higher than a judge tab scratch. Additionally, the tournament should make an effort to anonymize the clash or, at the very least, limit the number of people that have access to the clash justification. Debater clashes only apply to in-rounds. If scratched teams hit during out rounds, tab staff must notify equity officers, who shall make a recommendation (after talking with the individual who submitted the scratch) as to how to hold the round in the most equitable manner possible.
 

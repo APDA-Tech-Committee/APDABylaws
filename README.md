@@ -525,3 +525,5 @@ In the case that all tiebreaks in tab policy have been exhausted and a speaker a
 24\. Tournaments ought, barring motions redacted due to sensitive topic area, post all debated motions, and their gov/opp win rates. If there is an opt-out, tournaments should post the backup motion that is debated. These should be posted alongside the tournament results post (see BP 8).
 25\. Tournaments ought prohibit the use of generative AI at tournaments, and include in their tab policies that the use of such technology constitutes an auto-drop.
 
+26\. Schools that intend to host the APDA National Championship should publicize a budget to the body during the scheduling process. Once a host for the APDA National Championship is selected, the hosting schools should publicize a budget including, but not limited to: expected reg, reg breaks, banquet venue, food costs, room renting costs, and alumni subsidies.
+

@@ -529,3 +529,4 @@ In the case that all tiebreaks in tab policy have been exhausted and a speaker a
 
 27\. Assuming debater consent, tournaments should designate a random room within the top 2 brackets as a ‘recording room’ that records all rounds that occur within the room (with debater consent). Assuming debater consent, tournaments should record at least one outround from every set of outrounds that occur (one quarterfinal, one semifinal, etc.).
 
+28\. Tournaments ought not accept tab scratches from third-parties not named in the tab scratch, unless that scratch has been approved by two members of the equity and/or tab staff. This best practice shall not be construed to preclude schools from notifying tournaments of debaters with additional affiliations.

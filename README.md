@@ -527,3 +527,5 @@ In the case that all tiebreaks in tab policy have been exhausted and a speaker a
 
 26\. Schools that intend to host the APDA National Championship should publicize a budget to the body during the scheduling process. Once a host for the APDA National Championship is selected, the hosting schools should publicize a budget including, but not limited to: expected reg, reg breaks, banquet venue, food costs, room renting costs, and alumni subsidies.
 
+27\. Assuming debater consent, tournaments should designate a random room within the top 2 brackets as a ‘recording room’ that records all rounds that occur within the room (with debater consent). Assuming debater consent, tournaments should record at least one outround from every set of outrounds that occur (one quarterfinal, one semifinal, etc.).
+

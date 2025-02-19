@@ -491,6 +491,8 @@ Appendix B: Best Practices
 
 7\. Sanctioned tournaments should provide certain tab data to the APDA Board by 11:59 PM Eastern Standard Time on the second Sunday after the tournament. Such data shall be submitted electronically and include: the full speaker tab (including novice status), the full team tab, the pairings for each round (including out-rounds and out-rounds judging), and the results of all outrounds (including the decisions and the sides of each team in each round).
 
+This is to be submitted in both a human-readable format (PDF or Google Docs) and a machine-readable format (JSON, CSV, or DebateXML in descending order of preference).
+
 8\. Sanctioned tournaments should post on https://apda.online/forum/ the results of their tournament by 11:59 PM on the Monday after the tournament. As a reminder, these results may include no ties. These results should include:
 
 - A thank you to the dinos who attended the tournament, as well as a list of those who did so.

@@ -485,13 +485,11 @@ Appendix B: Best Practices
 
 4\. Non-title tournaments ought offer debaters the option of justifying tab scratches to the debater’s choice of either the tab observer, equity officers, or the tab director (or designee thereof) at some point prior to round one. The person approving the scratch ought not be the person on whom the tab scratch is being justified.
 
-5\. During rounds at all sanctioned APDA tournaments, the tab director may choose to cap points of clarification and/or case construct at a total of at most 15 minutes in maximum length. Tournaments should inform judges and competitors that Points of Clarification may be cut off at any point conditional on both teams’ consent..
+5\. During rounds at all sanctioned APDA tournaments, the tab director may choose to cap points of clarification and/or case construct at a total of at most 15 minutes in maximum length. Tournaments should inform judges and competitors that Points of Clarification may be cut off at any point conditional on both teams’ consent.
 
 6\. All tournaments should specify the conditions, composition, and size of the break prior to the beginning of their tournament (e.g., prior to the start of round one).
 
-7\. Sanctioned tournaments should provide certain tab data to the APDA Board by 11:59 PM Eastern Standard Time on the second Sunday after the tournament. Such data shall be submitted electronically and include: the full speaker tab (including novice status), the full team tab, the pairings for each round (including out-rounds and out-rounds judging), and the results of all outrounds (including the decisions and the sides of each team in each round).
-
-This is to be submitted in both a human-readable format (PDF or Google Docs) and a machine-readable format (JSON, CSV, or DebateXML in descending order of preference).
+7\. Sanctioned tournaments should provide certain tab data to the APDA Board by 11:59 PM Eastern Standard Time on the second Sunday after the tournament. Such data shall be submitted electronically and include: the full speaker tab (including novice status), the full team tab, the pairings for each round (including out-rounds and out-rounds judging), and the results of all outrounds (including the decisions and the sides of each team in each round). This is to be submitted in both a human-readable format (PDF or Google Docs) and a machine-readable format (JSON, CSV, or DebateXML in descending order of preference).
 
 8\. Sanctioned tournaments should post on https://apda.online/forum/ the results of their tournament by 11:59 PM on the Monday after the tournament. As a reminder, these results may include no ties. These results should include:
 
@@ -545,4 +543,5 @@ This is to be submitted in both a human-readable format (PDF or Google Docs) and
 28\. Tournaments ought not accept tab scratches from third-parties not named in the tab scratch, unless that scratch has been approved by two members of the equity and/or tab staff. This best practice shall not be construed to preclude schools from notifying tournaments of debaters with additional affiliations.
 
 29\. Motions tournaments should include \[this motion wording guide\](https://docs.google.com/document/d/1NDDpfFhQ90fU0hde_u3CmwyVTz8okVcLM9fJMU75hgQ/edit?usp=sharing) in their tab policies and advertise it in any relevant spaces (eg, Facebook pages, GroupMe chats, Discord channels, etc.). Similarly, chief adjudicators' motion briefings should mirror the rules outlined in this document. If chief adjudicators wish to introduce another motion type, they should make the rules for that new motion type clear to debaters in advance of round 1.
+
 30\. Tournaments should aim to nominate in-person tab observers whenever possible. This best practice shall not be construed to prohibit the nomination of virtual tab observers when an in-person tab observer cannot be found.

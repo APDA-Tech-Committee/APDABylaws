@@ -506,6 +506,8 @@ Member institutions who fit into neither of these categories will have their due
 
 **G.** Tournaments ought not accept tab scratches from third-parties not named in the tab scratch, unless that scratch has been approved by two members of the equity and/or tab staff. This best practice shall not be construed to preclude schools from notifying tournaments of debaters with additional affiliations.
 
+**H.** Tournaments should aim to nominate in-person equity officers whenever possible. This best practice shall not be construed to prohibit the nomination of virtual equity officers when an in-person equity officer cannot be found.
+
 ## Section IV: After the Tournament
 
 **A.** Sanctioned tournaments should provide certain tab data to the APDA Board by 11:59 PM Eastern Standard Time on the second Sunday after the tournament. Such data shall be submitted electronically and include: the full speaker tab (including novice status), the full team tab, the pairings for each round (including out-rounds and out-rounds judging), and the results of all outrounds (including the decisions and the sides of each team in each round). This is to be submitted in both a human-readable format (PDF or Google Docs) and a machine-readable format (JSON, CSV, or DebateXML in descending order of preference).

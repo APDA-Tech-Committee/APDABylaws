@@ -305,7 +305,9 @@ No loans, other than through the purchase of bond, debentures, or similar obliga
 Section 5.08 Tournaments
 ------------------------
 
-A. Sanctioning. APDA shall, by majority vote of the members, sanction debating tournaments hosted by its members either as an online, hybrid, or in-person tournament. A vote of the body promulgating a schedule shall be considered to sanction all the tournaments appearing on that schedule. Each sanctioned tournament shall make known to competitors its tabulation procedures, judging procedures and debating format, and, if providing accommodations to competitors, pledge to provide safe accommodations. Except as otherwise provided by the Certificate of Incorporation or these Bylaws, the Corporation shall not direct how a member shall run its tournament. In order to award points for Team, Speaker, or Club of the Year, a tournament must be APDA-sanctioned.
+A. Sanctioning. APDA shall, by majority vote of the members, sanction debating tournaments hosted by its members either as an online, hybrid, or in-person tournament. When requesting a hybrid modality, schools must specify at the time of sanctioning whether the tournament will permit hybrid/semi-hybrid competitors, hybrid judges, or both. A vote of the body promulgating a schedule shall be considered to sanction all the tournaments appearing on that schedule. Each sanctioned tournament shall make known to competitors its tabulation procedures, judging procedures and debating format, and, if providing accommodations to competitors, pledge to provide safe accommodations. Except as otherwise provided by the Certificate of Incorporation or these Bylaws, the Corporation shall not direct how a member shall run its tournament. In order to award points for Team, Speaker, or Club of the Year, a tournament must be APDA-sanctioned.
+
+Once specified, changes to the designated modality may only be made with approval by a majority vote of the members at a meeting that satisfies a quorum.
 
 If a tournament must change their modality fewer than two weeks before the tournament, the modality can be switched by a unanimous vote of APDA Board rather than an APDA Meeting.
 

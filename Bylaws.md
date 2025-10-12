@@ -309,6 +309,8 @@ A. Sanctioning. APDA shall, by majority vote of the members, sanction debating t
 
 If a tournament must change their modality fewer than two weeks before the tournament, the modality can be switched by a unanimous vote of APDA Board rather than an APDA Meeting.
 
+The use of virtual judges at in-person tournaments shall require approval by a majority vote of the APDA Board of Trustees.
+
 B. Sanctioning Criteria and Eligibility.
 
 APDA shall maintain a “Best Practices” document, containing a list of expectations with which APDA-sanctioned tournaments should comply, and append that document to these bylaws. This document may be amended by a two-thirds vote of the members at a meeting that satisfies a quorum. If a member that has hosted an APDA-sanctioned tournament requests that one of its future tournaments be sanctioned by APDA, the member must disclose the answer to each of the following questions about its most recent APDA-sanctioned tournament: (1) Did the tournament violate any of the Best Practices?; (2) If any of the Best Practices were violated, why were they violated, and what steps are being taken to ensure the practices are not violated at future tournaments? Disclosure must be made to the league by posting in the “General” section of APDA’s private online message board. Disclosure must take place no later than 2 weeks prior to the meeting at which the member is requesting an APDA-sanction for its tournament. The Board of Trustees may grant extensions on a case-by-case basis. British Parliamentary debate tournaments and the North American Debate Championship shall not be required to adhere to these requirements.

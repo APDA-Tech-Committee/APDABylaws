@@ -518,4 +518,4 @@ Member institutions who fit into neither of these categories will have their due
 
 **B.** Sanctioned tournaments should post on https://apda.online/forum/ the results of their tournament by 11:59 PM on the Monday after the tournament. These results should include: Dinos, novice and varsity team and speaker awards, and elimination round results, subject to the formatting in the pinned forum post.
 
-**C.** Tournaments ought, barring motions redacted due to sensitive topic area, post all debated motions, and their gov/opp win rates. If there is an opt-out, tournaments should post the backup motion that is debated. These should be posted alongside the tournament results post (see BP 8).
+**C.** Tournaments ought, barring motions redacted due to sensitive topic area, post all debated motions, the CA(s) primarily responsible for proposing each motion, and their gov/opp win rates. If there is an opt-out, tournaments should post the backup motion that is debated. These should be posted alongside the tournament results post (see BP 8).

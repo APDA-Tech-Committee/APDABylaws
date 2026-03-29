@@ -388,7 +388,7 @@ In order to permit tournament hosts to comply with Section 5.09.c.1.a of these B
 
 F. The Powers of Nationals Tab Staff
 
-The Tabulation (Tab) Staff of Nationals shall be at least 4 people, not including the Tab Observer. Once appointed, the Tab Staff shall have the power and responsibilities of any non-title tournament tab staff, including, but not limited to, setting tab policy, pairing rounds, laying judges and panels, and ensuring the validity of registration information, seeding, and qualification transfers in line with Section 5.09 C. They will resolve all internal disagreements by simple majority vote. In the event of a tie, the Tab Observer may vote to break the tie. Additionally, the Tab Staff shall accept Tab and Debater Scratches at Nationals by unanimous vote, excluding all recusals for conflicts of interest. Equity officers may accept and anonymize scratch justifications, but the Tab Staff are the only body empowered to accept and enter scratches at Nationals.
+The Tabulation (Tab) Staff of Nationals shall be at least 4 people, not including the Tab Observer. Once appointed, the Tab Staff shall have the power and responsibilities of any non-title tournament tab staff, including, but not limited to, setting tab policy, pairing rounds, laying judges and panels, and ensuring the validity of registration information, seeding, and qualification transfers in line with Section 5.09 C. They will resolve all internal disagreements by simple majority vote. In the event of a tie, the Tab Observer may vote to break the tie. Additionally, the Tab Staff shall accept Tab and Debater Scratches at Nationals by unanimous vote, excluding all recusals for conflicts of interest. Equity officers may accept and anonymize scratch justifications, but the Tab Staff are the only body empowered to accept and enter scratches at Nationals. These rules ought not apply to scratches submitted by judges.
 
 G. The Selection of Nationals Tab Staff
 
@@ -529,6 +529,8 @@ Member institutions who fit into neither of these categories will have their due
 **G.** Tournaments ought not accept tab scratches from third-parties not named in the tab scratch, unless that scratch has been approved by two members of the equity and/or tab staff. This best practice shall not be construed to preclude schools from notifying tournaments of debaters with additional affiliations.
 
 **H.** Tournaments should aim to nominate in-person equity officers whenever possible. This best practice shall not be construed to prohibit the nomination of virtual equity officers when an in-person equity officer cannot be found.
+
+**I.** Tournament ought also accept scratches submitted by judges on teams at the tournament. These scratches shall be accepted without additional justification.
 
 ## Section IV: After the Tournament
 

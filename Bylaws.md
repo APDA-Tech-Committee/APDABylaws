@@ -355,7 +355,7 @@ F. Pro-Ams Tournaments
 
 G. Online Tournaments.
 
-In the event that the sanctioned schedule has tournaments that are to be held solely online, there shall only be one (1) sanctioned tournament per weekend, to be sanctioned a tournament must have at least eight (8) teams compete in more than half of the in-rounds, be held on either Discord or Zoom, and not charge more than $30 in registration fees. 5.08\[D\] shall not apply to online tournaments.
+In the event that the sanctioned schedule has tournaments that are to be held solely online, there shall only be one (1) sanctioned tournament per weekend, to be sanctioned a tournament must have at least eight (8) teams compete in more than half of the in-rounds, be held on either Discord or Zoom, and not charge more than $60 in registration fees. 5.08\[D\] shall not apply to online tournaments.
 
 Section 5.09 National Debate Championship
 -----------------------------------------

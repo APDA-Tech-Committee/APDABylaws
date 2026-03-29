@@ -311,7 +311,7 @@ Once specified, changes to the designated modality may only be made with approva
 
 If a tournament must change their modality fewer than two weeks before the tournament, the modality can be switched by a unanimous vote of APDA Board rather than an APDA Meeting.
 
-The use of virtual judges at in-person tournaments shall require approval by a majority vote of the APDA Board of Trustees.
+The use of non-dino virtual judges at in-person tournaments shall require approval by a majority vote of the APDA Board of Trustees. Tournaments may use dino virtual judges without additional approval.
 
 B. Sanctioning Criteria and Eligibility.
 

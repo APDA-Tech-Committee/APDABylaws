@@ -332,13 +332,15 @@ A. Sanctioning. APDA shall, by majority vote of the members, sanction debating t
 
 i. Modality: as an online, hybrid, or in-person tournament. When requesting a hybrid modality, schools must specify at the time of sanctioning whether the tournament will permit hybrid/semi-hybrid competitors, hybrid judges, or both.
 
-ii. Competitor eligibility: as an open, semi-open, or closed tournament. An open tournament is a tournament that allows competitors who lack affiliation or eligibility to compete, a semi-open tournament allows competitors who lack affiliation or eligibility to compete if partnered with a debater with affiliation and eligibility. A closed tournament only allows debaters with affiliation and eligibility. This goes into effect on 11/1.
+ii. Competitor eligibility: as an open, semi-open, or closed tournament. An open tournament is a tournament that allows competitors who lack affiliation or eligibility to compete, a semi-open tournament allows competitors who lack affiliation or eligibility to compete if partnered with a debater with affiliation and eligibility. A closed tournament only allows debaters with affiliation and eligibility. This goes into effect on 11/1/2026.
+
+iii. Topic type: as a motions or a cases tournament \[this change goes into effect on 01/04/2027.\]
 
 A vote of the body promulgating a schedule shall be considered to sanction all the tournaments appearing on that schedule. Each sanctioned tournament shall make known to competitors its tabulation procedures, judging procedures and debating format, and, if providing accommodations to competitors, pledge to provide safe accommodations. Except as otherwise provided by the Certificate of Incorporation or these Bylaws, the Corporation shall not direct how a member shall run its tournament. In order to award points for Team, Speaker, or Club of the Year, a tournament must be APDA-sanctioned.
 
-Once specified, changes to the designated modality or competitor eligibility may only be made with approval by a majority vote of the members at a meeting that satisfies a quorum.
+Once specified, changes to the designated modality, or competitor eligibility, or topic type may only be made with approval by a majority vote of the members at a meeting that satisfies a quorum.
 
-If a tournament must change their modality or competitor eligibility fewer than two weeks before the tournament, the modality can be switched by a unanimous vote of the ex-officio members of the board of trustees rather than an APDA Meeting. If more than three members are recused from a vote, the modality must be switched by the Class A and B trustees.
+If a tournament must change their designated modality, or competitor eligibility, or topic type fewer than two weeks before the tournament, the modality can be switched by a unanimous vote of the ex-officio members of the board of trustees rather than an APDA Meeting. If more than three members are recused from a vote, the modality must be switched by the Class A and B trustees.
 
 The use of non-dino virtual judges at in-person tournaments shall require approval by a majority vote of the ex-officio members of the Board of Trustees. Tournaments may use dino virtual judges without additional approval. A dino judge is a judge who either has no remaining eligibility or a judge that has previously used APDA eligibility but is not presently primarily enrolled at a member institution. A majority of the ex-officio members of the Board of Trustees may allow for individuals who do not meet this criteria to be included under this provision, which shall stand until the individual competes at an APDA-sanctioned tournament as an affiliated competitor.
 

@@ -405,7 +405,16 @@ Section 5.11 National Debate Championship
 
 A. Championship. APDA shall sponsor an annual National Debate Championship (“Championship” or “Nationals”). The host and location of the Championship shall be determined by majority vote of the members. APDA shall establish tabulation and equity procedures for the Championship in accordance with Sections 5.11 D, E, and F. No person serving on the tabulation staff or as a tabulation observer shall be permitted to receive monetary or fungible compensation specifically affected by the results of the National Debate Championship. Any individual found to receive these benefits will be subject to removal from the tabulation room at the discretion of the Class A and B Trustees.
 
-B. Competitors. Only competitors sponsored by a member of APDA may compete at the Championship. Each competitor shall be a student that is primarily enrolled in the community college, junior college, four-year college, or university which sponsors them. One may participate in the championship if they used their last remaining semester of eligibility within the same academic year. No competitor shall compete in the national championship more than four times. Both competitors in each two-person team competing at the Championship shall be sponsored by the same member.
+B. Competitors. Only competitors sponsored by a member of APDA may compete at the Championship.
+
+Schools are required to clear all debts with other schools that have been filed with the Board unless those debts were filed within 30 days of the date of the Championship. The Board shall be responsible for collecting and maintaining evidence of all claims. For purposes of Championship eligibility, a school may clear a debt by doing any of the following:
+
+- Evidence of payment of the debt in question.
+- Evidence of pending payment of the debt in question.
+- Demonstrating, to the satisfaction of the Class A and Class B trustees by unanimous vote, that a preexisting agreement with the creditor school makes payment unnecessary.
+- Demonstrating, to the satisfaction of the Class A and Class B trustees by unanimous vote, that a financial emergency or other extenuating circumstance warrants the excusal or deferral of payment.
+
+Each competitor shall be a student that is primarily enrolled in the community college, junior college, four-year college, or university which sponsors them. One may participate in the championship if they used their last remaining semester of eligibility within the same academic year. No competitor shall compete in the national championship more than four times. Both competitors in each two-person team competing at the Championship shall be sponsored by the same member.
 
 C. Qualification.
 

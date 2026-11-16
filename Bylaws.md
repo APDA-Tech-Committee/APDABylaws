@@ -302,6 +302,8 @@ The Certificate of Incorporation may be amended by the members pursuant to §802
 
 These Bylaws may be amended or repealed, and new Bylaws may be adopted only by a two-thirds vote of those present in a quorum meeting. If any Bylaw regulating an impending election of trustees is adopted, amended or repealed by the Board, there shall be set forth in the notice of the next meeting of members for the election of trustees the Bylaws so adopted, amended or repealed, together with the concise statement of the changes made.
 
+The Vice President for Operations shall be authorized to correct article and section designations, punctuation, capitalization, and cross-references and to make such other technical and conforming changes as may be necessary to reflect the intent of the Body in these bylaws, insofar as they do not change the meaning of the bylaws.
+
 Section 5.06 Indemnification and Insurance
 ------------------------------------------
 

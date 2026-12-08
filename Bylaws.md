@@ -381,7 +381,7 @@ F. Pro-Ams Tournaments
 1\. APDA shall, by majority vote of the members, determine the host of the Pro-Ams Tournament. It shall be held in the fall semester. The members may, by majority vote, elect to schedule a second Pro-Ams tournament in the spring semester. The host of such tournament shall be determined in the same way as the fall tournament.
 2\. If a Pro-Ams tournament would otherwise be qualifying under Section 5.10.a, it shall still be qualifying for Club of the Year points, Speaker of the Year points, and as it pertains to qualification to the National Championship, notwithstanding 5.10.a.1.
 
-F. Underrepresented Group Tournaments
+G. Underrepresented Group Tournaments
 
 1\. Definitions. Underrepresented group tournaments, as defined in this subsection, specifically seek to mitigate systemic exclusion in parliamentary debate. A gender minority tournament centers debaters who do not identify as cisgender men. A people of color tournament centers debaters who identify as people of color.
 2\. Determination of Eligibility. The member institution hosting the tournament relinquishes the authority to determine the gender or racial identity of any debater; debater registration for such tournaments shall be based on an honor system.

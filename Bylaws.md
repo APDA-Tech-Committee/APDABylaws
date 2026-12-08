@@ -535,7 +535,7 @@ A. Scope. For the purposes of these bylaws, the following terms shall have the m
 
 (b) Class A and B Trustees. Members of the Board of Trustees elected at the Annual Meeting who may not participate in any APDA sanctioned tournament, or compete for or serve as the coach of any member institution.
 
-(c) Dino. \[Pending Vote\]
+(c) Dino. An individual who either has no remaining eligibility or that has previously used APDA eligibility but is not presently primarily enrolled at a member institution.
 
 (d) Ex-Officio Members of the Board of Trustees. Members of the Board of Trustees elected at the Elections Meeting. These include the President, the Vice President for Operations, the Vice President for Finance, and the three Members at Large.
 
